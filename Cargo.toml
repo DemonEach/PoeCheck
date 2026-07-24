@@ -1,0 +1,8 @@
+[package]
+name = "poecheck"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.35"
+global-hotkey = "0.8"
